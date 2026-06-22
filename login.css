@@ -1,0 +1,55 @@
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background: #121212;
+    font-family: Arial;
+}
+
+.container {
+    background: #1f1f1f;
+    padding: 30px;
+    border-radius: 10px;
+    width: 300px;
+}
+
+h2 {
+    color: white;
+    text-align: center;
+}
+
+input {
+    width: 100%;
+    padding: 10px;
+    margin: 10px 0;
+    border: none;
+    border-radius: 5px;
+}
+
+button {
+    width: 100%;
+    padding: 10px;
+    background: #00b894;
+    border: none;
+    color: white;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+.password-box {
+    position: relative;
+}
+
+#toggleBtn {
+    position: absolute;
+    right: 0;
+    top: 10px;
+    width: 70px;
+    height: 36px;
+}
+
+#message {
+    color: red;
+    text-align: center;
+}
